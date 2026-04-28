@@ -1,13 +1,13 @@
 [tool.poetry]
 name = "ical-rental-sync"
-version = "0.1.0"
+version = "0.1.1"
 description = "Sync iCal calendars from Airbnb, Booking.com and other rental platforms into a unified availability model."
 authors = ["Brigli Bushati's Coding"]
 readme = "README.md"
 license = "MIT"
 homepage = "https://brigli-the-coder/"
 repository = "https://github.com/brigli-the-coder/ical-rental-sync"
-documentation = "https://brigli-the-coder.github.io/brigli/"
+documentation = "https://brigli-the-coder.com/"
 keywords = ["airbnb", "booking", "ical", "rental", "calendar", "sync", "django"]
 classifiers = [
     "Development Status :: 3 - Alpha",
