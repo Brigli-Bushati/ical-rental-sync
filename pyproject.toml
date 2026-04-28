@@ -1,0 +1,41 @@
+[tool.poetry]
+name = "ical-rental-sync"
+version = "0.1.0"
+description = "Sync iCal calendars from Airbnb, Booking.com and other rental platforms into a unified availability model."
+authors = ["Brigli Bushati's Coding"]
+readme = "README.md"
+license = "MIT"
+homepage = "https://brigli-the-coder/"
+repository = "https://github.com/brigli-the-coder/ical-rental-sync"
+documentation = "https://brigli-the-coder.github.io/brigli/"
+keywords = ["airbnb", "booking", "ical", "rental", "calendar", "sync", "django"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+packages = [{include = "ical_rental_sync"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+requests = "^2.31"
+icalendar = "^5.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4"
+pytest-mock = "^3.12"
+responses = "^0.24"   # mocks HTTP requests in tests
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
