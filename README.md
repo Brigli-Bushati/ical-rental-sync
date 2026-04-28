@@ -233,7 +233,7 @@ Expected output:
 
 ## Created by
 
-**Brigli The Coder** — [brigli-the-coder.github.io/brigli](https://brigli-the-coder.github.io/brigli/)
+**Brigli The Coder** — [brigli-the-coder.com/](https://brigli-the-coder.com/)
 
 Built to solve a real problem for rental businesses in Albania and beyond.
 Contributions welcome — open an issue or a PR!

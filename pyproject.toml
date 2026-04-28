@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "ical-rental-sync"
-version = "0.1.1"
+version = "0.1.2"
 description = "Sync iCal calendars from Airbnb, Booking.com and other rental platforms into a unified availability model."
 authors = ["Brigli Bushati's Coding"]
 readme = "README.md"
